@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: industry-pulse-signage
+decision: scanned homebuilder + signage + government + permitting feeds
+outcome: Lennar (B9's top builder account) faces a class action over a soft Q1 delivery outlook (17-18k vs ~19.9k consensus); expect tighter marketing spend, so B9 should lead with reorders, refaces and closeout signage over new model-park packages, and pitch Jacksonville-based Dream Finders on rebranding Beazer communities.
+lesson: Builder consolidation (Dream Finders-Beazer, Berkshire-Taylor Morrison) is the steadiest signage demand driver this year: every merger creates rebrand and reface work even when new-community launches slow.
+tags: signage,industry,brand9,homebuilders
+confidence: 0.6
+~~~
