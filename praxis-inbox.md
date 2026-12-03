@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: first-principles-spike
+decision: spiked the question "What letter height does a sign need to be read at a given distance and traffic speed?"
+outcome: delta category was rediscovered
+lesson: Reasoning recovers the structure and the reason behind a standard (30 ft/in = 20/20 threshold with ~2x margin) but not its calibrated table values; derive the shape, retrieve the constants.
+tags: first-principles,praxis,reasoning
+confidence: 0.6
+~~~
