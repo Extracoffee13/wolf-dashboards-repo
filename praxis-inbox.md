@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: skill-discovery
+decision: scanned mcp.directory + github + npm + pypi + anthropic news
+outcome: 5 candidates found scoring >=3, top one was caught (Claude Code plugin that blocks test-cheating "done" claims)
+lesson: The official MCP Registry now out-publishes GitHub topics for business-grade remote MCP servers (ads, property records, security checks); GitHub topics skew to hobby skills, so weight the registry first next cycle. mcp.directory was unreachable (network policy).
+tags: skills,discovery,ecosystem
+confidence: 0.6
+~~~
