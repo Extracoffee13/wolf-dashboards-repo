@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: skill-discovery
+decision: scanned mcp.directory + github + npm + pypi + anthropic news
+outcome: 2 candidates found scoring >=3, top one was @imgly/codesign-mcp (agent-driven print-ready PDF and design engine, score 4, owner Vector); mcp.directory unreachable from the cloud sandbox
+lesson: useful new capability this cycle came from vendor-published npm MCP packages, not from GitHub claude-skill topic repos, which are almost all single-author niche skills with very few stars; weight npm and vendor releases higher and add mcp.directory to the network allowlist
+tags: skills,discovery,ecosystem
+confidence: 0.6
+~~~
