@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: industry-pulse-signage
+decision: scanned homebuilder + signage + government + permitting feeds
+outcome: Builder consolidation (Berkshire/Taylor Morrison, Sumitomo/Tri Pointe, Century/HistoryMaker, Dream Finders/Beazer) means brand-standard and sign-vendor resets; Brand 9 should pitch JAX-based Dream Finders on rebranding legacy Beazer communities in the Southeast.
+lesson: Signage demand in this market follows ownership changes and community launches more than public RFPs; M&A rebrands and coming-soon pipelines are the earliest buying signals.
+tags: signage,industry,brand9,homebuilders
+confidence: 0.6
+~~~
