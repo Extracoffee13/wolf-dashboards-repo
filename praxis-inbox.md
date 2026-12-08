@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: construct-standup
+decision: ran end-of-day standup synthesis across all active agents
+outcome: Three independent AP scans (signage M&A, Hartley/Lennar, rigid-sign price curve) converged on "the builder program, not the sign, is Brand 9's asset" ahead of Lennar's Dec 16 print; all 5 captures sit on unmerged branches.
+lesson: Separate scheduled jobs reached the same thesis on their own (Brand 9's value is the repeatable builder program). They can't see each other, and the one place that could connect them, the inbox on main, never receives their captures. Fix the merge path before trusting promotions, and stop defaulting confidence to 0.6.
+tags: standup,construct,daily,synthesis
+confidence: 0.7
+~~~
