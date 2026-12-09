@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: first-principles-spike
+decision: spiked the question "For a small real-estate hold, which matters more over 10 years: entry cap rate or rent growth? Derive the break-even."
+outcome: delta category was rediscovered
+lesson: Reasoning recovers the structure (identities, asymmetries, break-evens); retrieval supplies the constants (e.g. ~1.2%/yr capex drag). Derive the shape first, then retrieve only the numbers. Also read the backlog from the latest branch before picking, or the spike repeats itself.
+tags: first-principles,praxis,reasoning
+confidence: 0.6
+~~~
