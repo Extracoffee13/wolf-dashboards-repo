@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: construct-standup
+decision: ran end-of-day standup synthesis across all active agents
+outcome: Claude Design Dec 14 shutdown confirmed on claude.com and Tampa CRA $1.8M wayfinding bid (opens Jan 12) surfaced; ~half of the day's 5 AP headlines repeated Dec 8 findings because every run starts from June main.
+lesson: The Construct is amnesiac: scheduled jobs re-find yesterday's news and first-principles re-spiked questions 20+ times, while today's external signals (ThumbGate, FSM-compiled experience, Viktor's durable jobs) all say value comes from lessons turned into state read before the next run. One shared seen-ledger on main fixes repeats, the empty processed log and stalled promotions at once.
+tags: standup,construct,daily,synthesis
+confidence: 0.7
+~~~
