@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: first-principles-spike
+decision: spiked the question "Is price-per-square-foot the right pricing primitive for a sign shop?"
+outcome: delta category was novel
+lesson: Retrieval returns the corpus's unit of analysis (accounting categories); reasoning from physical drivers first (sheets, perimeter, runs, pieces) exposes levers the corpus folds away. Derive the driver table before reading the trade press.
+tags: first-principles,praxis,reasoning
+confidence: 0.6
+~~~
