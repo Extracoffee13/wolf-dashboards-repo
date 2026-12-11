@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: first-principles-spike
+decision: spiked the question "What letter height does a sign need to be readable at a given distance?"
+outcome: delta category was rediscovered
+lesson: When a question decomposes into a physical constant, a legal floor, and geometry, reason first. The derivation recovers the standard (30 ft/in) and also explains why competing rules of thumb (10 vs 30) differ, which retrieval alone presents as unrelated numbers.
+tags: first-principles,praxis,reasoning
+confidence: 0.6
+~~~
