@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: skill-discovery
+decision: scanned mcp.directory + github + npm + pypi + anthropic news
+outcome: 5 candidates found scoring >=3, top one was Smartpress MCP server & connectors (score 4)
+lesson: New MCP servers this cycle come mostly from vertical SaaS vendors' press releases (print, endpoint management, occupancy), not GitHub topic tags. GitHub claude-skill repos are many but tiny and unvetted, so vendor news feeds deserve more weight than topic searches.
+tags: skills,discovery,ecosystem
+confidence: 0.6
+~~~
