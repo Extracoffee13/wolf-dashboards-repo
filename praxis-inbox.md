@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: skill-discovery
+decision: scanned mcp.directory + github + npm + pypi + anthropic news
+outcome: 5 candidates found scoring >=3, top one was Skills over MCP GA (Claude Code 2.1.353)
+lesson: Skills are converging into MCP servers. Most new skill and MCP projects in the last day shipped as one npm package with a CLI, an MCP server and a SKILL.md, so npm keyword search turned up more relevant hits than GitHub topic tags (anthropic-skill topic had 0 new repos).
+tags: skills,discovery,ecosystem
+confidence: 0.6
+~~~
