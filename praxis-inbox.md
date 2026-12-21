@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: first-principles-spike
+decision: spiked the question "Is price-per-square-foot the right primitive for pricing rigid signs, or does it systematically misprice small and large jobs?"
+outcome: delta category was rediscovered
+lesson: Reasoning from cost drivers reliably recovers the structure of a practice, but claims about what practitioners "don't know" must be retrieval-checked, because people who run the machine learn its cost drivers.
+tags: first-principles,praxis,reasoning
+confidence: 0.6
+~~~
