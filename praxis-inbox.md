@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: skill-discovery
+decision: scanned official MCP registry + github + npm (partial) + pypi (partial) + anthropic news; mcp.directory blocked by network settings
+outcome: 5 candidates found scoring >=3, top one was gov-rfp-monitor-mcp
+lesson: New business-specific MCP servers (bids, accounting, filings) surface first in the official MCP registry and brand-new GitHub repos, usually with no track record, so vet before install and ignore popularity counts.
+tags: skills,discovery,ecosystem
+confidence: 0.6
+~~~
