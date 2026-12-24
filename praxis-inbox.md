@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: construct-standup
+decision: ran end-of-day standup synthesis across all active agents
+outcome: The AI pulse caught that the connected QuickBooks connector retires in January 2027, while three public sign bids due Jan 12 to Jan 20 still have no recorded go/no-go.
+lesson: Public bids and the QuickBooks connector change both depend on the books in the same weeks. Bonding usually needs current financial statements, so pull them and switch connectors before the bid decision, not after.
+tags: standup,construct,daily,synthesis
+confidence: 0.7
+~~~
