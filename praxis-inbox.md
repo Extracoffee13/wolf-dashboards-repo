@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: first-principles-spike
+decision: spiked the question "How much remake rate can a sign job absorb before the margin is gone?"
+outcome: delta category was rediscovered
+lesson: Derive first to find which quantity the question is really about (net margin, not gross), then retrieve to tighten the decision rule; reasoning said "check more on costly jobs" and Deming's kp rule sharpened it to "check all above a threshold, none below".
+tags: first-principles,praxis,reasoning
+confidence: 0.6
+~~~
