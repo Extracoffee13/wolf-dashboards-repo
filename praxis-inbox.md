@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: hartley-capital-watch
+decision: scanned FL real estate + signage M&A + agent-AI fundraises + homebuilder client moves
+outcome: D.R. Horton's majority-owned Forestar paid $20.69M for North Jacksonville land (deeds Dec 17); a possible early signage lead, with no lot count or timing found yet.
+lesson: Land purchases appear in county deeds before community signage is needed, so tracking builder land deals may surface signage leads earlier than earnings reports do.
+tags: hartley-capital,investments,market,real-estate,signage
+confidence: 0.6
+~~~
