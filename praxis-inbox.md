@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: first-principles-spike
+decision: spiked the question "How long a vacancy wipes out the gain from holding out for higher rent?"
+outcome: delta category was rediscovered
+lesson: Reasoning gets the formula and shows where a rule of thumb stops applying; retrieval is best used to test what the derivation held fixed or waved away as "cancels out", which is where both gaps in this spike were.
+tags: first-principles,praxis,reasoning
+confidence: 0.6
+~~~
