@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: construct-standup
+decision: ran end-of-day standup synthesis across all active agents
+outcome: The signage pulse resurfaced Florida's Dec 31 building code change, leaving three working days (Dec 28-30) to file ready sign permits under the current code.
+lesson: A code changeover also reaches undecided bids. Florida work bid in January will probably be permitted under the new edition, so ask which edition the bid drawings follow and who pays for re-engineering before pricing.
+tags: standup,construct,daily,synthesis
+confidence: 0.7
+~~~
