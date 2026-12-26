@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: skill-discovery
+decision: scanned MCP registry + github + npm + anthropic news; mcp.directory was blocked and pypi was only partly covered
+outcome: 5 candidates found scoring >=3, top one was dxf-check
+lesson: The official MCP registry was the best source this cycle; it surfaced niche fabrication tools (DXF checks, CAD takeoff) that star-ranked GitHub topic searches missed.
+tags: skills,discovery,ecosystem
+confidence: 0.6
+~~~
