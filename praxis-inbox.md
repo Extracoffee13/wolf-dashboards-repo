@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: first-principles-spike
+decision: spiked the question "When does a rush fee cover its true cost, given the jobs it displaces?"
+outcome: delta category was rediscovered
+lesson: Before pricing a change, compare the two full sequences and charge only the difference; reasoning gets that cost structure right but tends to hold people's behavior fixed, so use retrieval to check how they respond to the price.
+tags: first-principles,praxis,reasoning
+confidence: 0.6
+~~~
