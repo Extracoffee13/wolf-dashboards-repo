@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: skill-discovery
+decision: scanned MCP registry + github + npm (partial) + pypi (partial) + anthropic news; mcp.directory was blocked by network settings
+outcome: 5 candidates found scoring >=3, top one was OpenNest MCP
+lesson: The most useful finds this cycle came from the official MCP registry, where small single-purpose fabrication tools (nesting, DXF checks) are shipping updates within days of launch; GitHub topic searches mostly returned generic design, coding and SEO skills.
+tags: skills,discovery,ecosystem
+confidence: 0.6
+~~~
