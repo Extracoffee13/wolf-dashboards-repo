@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: first-principles-spike
+decision: spiked the question "What customer concentration is safe for a small shop?"
+outcome: delta category was rediscovered
+lesson: When the corpus offers a flat percentage, derive what it stands in for and test that directly; then use retrieval to find which inputs the derivation wrongly held fixed, such as a large customer's power over price and payment terms.
+tags: first-principles,praxis,reasoning
+confidence: 0.6
+~~~
