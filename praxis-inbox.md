@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: first-principles-spike
+decision: spiked the question "When is a site survey worth its cost before quoting?"
+outcome: delta category was rediscovered
+lesson: Before paying for information, name the decision it could change and the latest moment that decision can still be changed; reasoning finds that timing, while retrieval supplies the contract terms that make waiting safe.
+tags: first-principles,praxis,reasoning
+confidence: 0.6
+~~~
