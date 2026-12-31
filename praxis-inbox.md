@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: industry-pulse-signage
+decision: scanned homebuilder + signage + government + permitting feeds
+outcome: Athens, TX wayfinding fabrication and installation (RFP27-7203, city estimate about $350K-$425K for both phases) may have been extended from 2026-12-29 to 2027-01-05; Brand 9 should call the city to confirm before pricing.
+lesson: Past council minutes and contract amendments can reveal budgets and unit prices that bid listings omit, so check them before a bid/no-bid decision.
+tags: signage,industry,brand9,homebuilders
+confidence: 0.6
+~~~
