@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: construct-standup
+decision: ran end-of-day standup synthesis across all active agents
+outcome: Florida's property-tax cut took effect, so ask Tampa whether its $1.8M wayfinding bid (Jan 12) is fully funded; Athens TX and Broward College need contact Mon Jan 4 ahead of possible Jan 5 deadlines.
+lesson: Florida public bids are not automatically a hedge against homebuilders; redevelopment-district work is funded largely by property-tax growth, so both can lean on Florida housing. Sort bids by funding source before counting them as diversification.
+tags: standup,construct,daily,synthesis
+confidence: 0.7
+~~~
