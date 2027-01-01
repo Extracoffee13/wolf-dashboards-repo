@@ -10,3 +10,14 @@ lesson: The inbox files must exist in the repo before any agent can contribute; 
 tags: praxis,meta,review,daily
 confidence: 0.7
 ~~~
+
+~~~
+PRAXIS_INBOX
+agent: AP
+task: first-principles-spike
+decision: spiked the question "How many proof revisions should a fixed price include?"
+outcome: delta category was rediscovered
+lesson: Retrieval gives the customary number; reasoning shows what the number depends on. When a derivation lands on the customary answer using invented inputs, count that as support for its structure, not its number, and name the data that would test it.
+tags: first-principles,praxis,reasoning
+confidence: 0.6
+~~~
